@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","60661","get a token with token id","Suite CardanoAPI","2026-12-04","broken","2026-12-04","tests.tokens.TokenTest","Test CardanoAPI","tests.tokens.TokenTest","getToken"
+"","60617","get stake with address","Suite CardanoAPI","2026-12-04","broken","2026-12-04","tests.stake.StakeTests","Test CardanoAPI","tests.stake.StakeTests","getStakeAddress"
+"","0","second test","Suite CardanoAPI","2026-12-04","passed","2026-12-04","tests.stake.StakeTests","Test CardanoAPI","tests.stake.StakeTests","secondTest"
